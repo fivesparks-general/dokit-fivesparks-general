@@ -1,7 +1,8 @@
 +++
 kind = "step"
 created = 2026-12-04T20:15:29Z
-state = "open"
+state = "closed"
+resolution = "done"
 priority = "low"
 +++
 # Remove andon's dokit presence support
