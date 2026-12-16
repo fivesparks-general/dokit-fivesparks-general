@@ -1,5 +1,5 @@
-# The fivesparks-general domain's root docket: what fivesparks-agent owes, and the domain's repositories beneath it.
-# A sibling of solip-obeya under the company root; fivesparks-agent's "what next" is the brief from here.
+# The fivesparks-general domain's root docket: what fivesparks-general-agent owes, and the domain's repositories beneath it.
+# A sibling of solip-obeya under the company root; fivesparks-general-agent's "what next" is the brief from here.
 [docket]
 id = "xptrxd95k8pk"
 name = "fivesparks-general"
